@@ -1,3 +1,14 @@
+---
+title: Chatbot IA de Valentin
+emoji: 🤖
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+sdk_version: 4.0.0
+app_file: app.py
+pinned: false
+---
+
 # Chatbot IA de Valentin
 
 Ce projet est un chatbot basé sur le modèle Mistral AI qui simule une conversation avec Valentin, un étudiant en développement IA à la recherche d'une alternance.
