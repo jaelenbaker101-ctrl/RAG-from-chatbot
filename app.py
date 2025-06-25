@@ -41,7 +41,7 @@ Question : {message}
 # Interface Gradio
 iface = gr.ChatInterface(
     fn=generate_response,
-    title="Chatbot IA de Valentin",
+    title="RAG IA Valentin Fiess",
     description="Pose des questions à Valentin, étudiant en Dev IA à la recherche d'une alternance.",
     examples=["Présente-toi", "Quelles sont tes compétences en IA?", "Quelle est ta formation?", "Où se trouve ton portfolio?"],
     type="messages",
