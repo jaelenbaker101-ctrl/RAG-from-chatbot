@@ -45,13 +45,4 @@ iface = gr.ChatInterface(
     description="Pose des questions à Valentin, étudiant en Dev IA à la recherche d'une alternance.",
     theme="soft",
     examples=["Présente-toi", "Quelles sont tes compétences en IA?", "Quelle est ta formation?", "Où se trouve ton portfolio?"],
-    retry_btn=True,
-    undo_btn=True,
 )
-
-# Pour le développement local
-if __name__ == "__main__":
-    iface.launch()
-# Pour Hugging Face Spaces
-else:
-    iface.launch(share=False)
