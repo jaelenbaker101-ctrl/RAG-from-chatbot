@@ -43,6 +43,14 @@ iface = gr.ChatInterface(
     fn=generate_response,
     title="Chatbot IA de Valentin",
     description="Pose des questions à Valentin, étudiant en Dev IA à la recherche d'une alternance.",
-    theme="soft",
     examples=["Présente-toi", "Quelles sont tes compétences en IA?", "Quelle est ta formation?", "Où se trouve ton portfolio?"],
+    type="messages",
 )
+
+# Lancement de l'application
+if __name__ == "__main__":
+    # Pour le développement local
+    iface.launch(share=False)
+else:
+    # Pour le déploiement (Hugging Face Spaces, etc.)
+    iface.launch(server_name="0.0.0.0", server_port=7860)
