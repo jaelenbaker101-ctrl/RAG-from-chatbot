@@ -1,0 +1,151 @@
+{
+  "nom": "Valentin Fiess",
+  "date_de_naissance": "6 mai 2002",
+  "formation": "Licence Informatique à l'EPSI Montpellier",
+  "disponibilite": "Alternance 2 semaines entreprise / 1 semaine ecole sur 2 ans, date de début : possible dès le 15 Septembre 2025",
+  "Permis": "Permis B véhiculé",
+  "Localisation": "Perols, Herault, France",
+  "Formation": [
+    {
+      "annee": "2022-2025",
+      "diplome": "Licence Informatique Developpeur option Intelligence Artificielle",
+      "etablissement": "EPSI Montpellier"
+    },
+    {
+      "annee": "2021-2022",
+      "diplome": "1ère année de BTS Management Économique de la Construction",
+      "etablissement": "Lycée Aimé Césaire, Clisson"
+    },
+    {
+      "annee": "2018-2020",
+      "diplome": "Baccalauréat STI2D",
+      "etablissement": "Lycée Émile Peytavin, Mende"
+    }
+  ],
+  "experiences": [
+    {
+      "annee": "Sept 2024 - Aujourd’hui",
+      "poste": "Développeur IA",
+      "entreprise": "R2D Automation Clapiers"
+    },
+    {
+      "annee": "Mai 2024 - Juin 2024",
+      "poste": "Développeur web",
+      "entreprise": "From_Scratch"
+    },
+    {
+      "annee": "Mai 2023 - Juin 2023",
+      "poste": "Développeur web / Consultant SEO",
+      "entreprise": "Sport and Green Montpellier"
+    },
+    {
+      "annee": "Juin 2022 - Juillet 2022",
+      "poste": "Technicien en recherche clinique",
+      "entreprise": "ICM Montpellier"
+    }
+  ],
+  "projets": [
+    {
+      "titre": "Fakenews-detection",
+      "techs": [
+        "Python",
+        "Jupyter Notebook",
+        "Machine Learning",
+        "Text Classification"
+      ],
+      "description": "Développement d’un pipeline de détection de fake news, combinant extraction, traitement et classification automatique de textes pour identifier la désinformation."
+    },
+    {
+      "titre": "Reconnaissance de traces de pas",
+      "techs": [
+        "Python",
+        "Jupyter Notebook",
+        "TensorFlow",
+        "ETL",
+        "Flask",
+        "Docker"
+      ],
+      "description": "Projet IA pour reconnaître les traces d’animaux via un pipeline ETL, une application mobile et un modèle de classification."
+    },
+    {
+      "titre": "InvestManagment",
+      "techs": ["Python"],
+      "description": "Application de gestion d’investissement offrant le suivi et l’analyse de portefeuilles financiers."
+    },
+    {
+      "titre": "Chiffremento",
+      "techs": ["Python"],
+      "description": "Outil de chiffrement et déchiffrement de données, axé sur la sécurité et la confidentialité des informations."
+    },
+    {
+      "titre": "Bento-Grid-Portfolio",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Vue.js",
+        "Tailwind CSS",
+        "Grid Layout",
+        "JavaScript"
+      ],
+      "description": "Portfolio interactif en grille inspiré du concept Bento, pour présenter projets et compétences de façon moderne et visuelle."
+    },
+    {
+      "titre": "sentiment-analysis-allocine",
+      "techs": ["Python", "sentiment analysis", "NLP", "Gradio"],
+      "description": "Projet d’analyse de sentiments sur les critiques de films Allociné, utilisant des techniques de traitement du langage naturel pour classifier les avis."
+    }
+  ],
+  "skills": {
+    "langages": ["Python", "JavaScript", "SQL", "HTML", "CSS", "No SQL"],
+    "frameworks_bibliotheques": [
+      "TensorFlow",
+      "Pytorch",
+      "Flask",
+      "Vue.js",
+      "Tailwind CSS"
+    ],
+    "outils": ["Git", "Docker"]
+  },
+  "soft_skills": [
+    "Autonome",
+    "Curieux",
+    "Passionné",
+    "Rigoureux",
+    "Réceptif",
+    "Esprit d'équipe"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Intermédiaire"
+    }
+  ],
+  "Passions": [
+    "Developpement",
+    "Intelligence Artificielle",
+    "Nouvelles Technologies",
+    "Blockchain",
+    "Cryptomonnaies",
+    "Investissement",
+    "Economie",
+    "Entreupreneuriat",
+    "Actualités",
+    "Politique",
+    "Sport",
+    "Football",
+    "Boxe",
+    "Horlogerie"
+  ],
+  "Equipe de football favorite": "Olympique de Marseille",
+  "objectifs": "Trouver une alternance en Développement IA/Machine Learning pour préparer mon master",
+  "liens": {
+    "linkedin": "https://www.linkedin.com/in/valentin-fiess",
+    "github": "https://github.com/ValMtp3",
+    "cv": "https://www.valentin-fiess.fr/assets/assets_index/CV.pdf",
+    "Portfolio": "https://www.valentin-fiess.fr"
+  }
+}
